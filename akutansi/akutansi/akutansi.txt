@@ -1,0 +1,31 @@
+1. Modul Utama (Core Accounting)
+
+Chart of Accounts (Daftar Akun): Daftar semua kategori transaksi (Aset, Kewajiban, Ekuitas, Pendapatan, dan Beban).
+General Ledger (Buku Besar): Catatan pusat dari semua transaksi yang masuk.
+Journal Entry: Fitur untuk memasukkan transaksi secara manual dengan sistem Double-entry Bookkeeping (Debit dan Kredit harus seimbang).
+Automatic Reconciliation: Fitur untuk mencocokkan data bank dengan catatan di aplikasi secara otomatis.
+
+2. Manajemen Arus Kas (Sales & Purchase)
+
+Invoicing & Billing: Membuat invoice untuk pelanggan dan mencatat tagihan dari supplier.
+Accounts Receivable (Piutang): Memantau siapa saja yang belum membayar kepada kita.
+Accounts Payable (Hutang): Memantau tagihan mana yang harus segera kita bayar.
+Multi-currency: Jika target penggunanya melakukan transaksi internasional.
+
+3. Laporan Keuangan (Reporting)
+
+Laporan Laba Rugi (Profit & Loss): Menunjukkan pendapatan dikurangi beban.
+Neraca (Balance Sheet): Menunjukkan posisi keuangan (Aset = Kewajiban + Ekuitas).
+Laporan Arus Kas (Cash Flow): Melacak pergerakan uang tunai masuk dan keluar.
+
+4. Fitur Tambahan (Essential Extras)
+
+Manajemen Pajak: Perhitungan otomatis PPN atau PPh sesuai regulasi.
+Role-based Access Control (RBAC): Membedakan hak akses antara Admin, Akuntan, dan Owner.
+Audit Log: Catatan jejak digital mengenai siapa yang mengubah atau menghapus data transaksi (sangat penting untuk mencegah kecurangan).
+
+Saran Teknologi (Tech Stack)
+
+Backend: PHP(Vanilla)
+Database: firebase (Gunakan tipe data DECIMAL untuk uang, jangan pernah gunakan FLOAT).
+Frontend: HTML(Vanilla)
